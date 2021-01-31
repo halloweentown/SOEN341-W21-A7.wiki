@@ -1,3 +1,5 @@
+
+***
 # Meeting #1 January 31, 2021 10am
 
 | Name        | Attendance   |
@@ -16,7 +18,7 @@ James Mariotti-Lapointe | Present
 - Went over a brief introduction of all the members such that we can place a voice to the name 
 - Said our names and field of study 
 
-### Tasks to be done and Discussion 
+## Tasks to be done and Discussion 
 **front end to be React Native**
 - The members assigned are Jackey, James, Jun Yi, and Zhuoyan
 
