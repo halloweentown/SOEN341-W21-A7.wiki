@@ -1,6 +1,6 @@
 
 ***
-# Meeting #1 January 31, 2021 10am
+# Meeting #1 January 31, 2021 10am - 1pm
 
 | Name        | Attendance   |
 | ------------- |:-------------|
