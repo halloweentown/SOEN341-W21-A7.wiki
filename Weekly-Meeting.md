@@ -11,7 +11,8 @@ Jackey Weng |
 James Mariotti-Lapointe |
 
 Introduction
-* hello
+
+*  hello
 Tasks to be done 
 * 
 Division of work
