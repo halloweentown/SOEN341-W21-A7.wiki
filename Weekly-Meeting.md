@@ -41,7 +41,7 @@ James Mariotti-Lapointe | Present
 - Allow user to following another user [Jun Yi]
 - Allow user to leave a comment for a picture that was posted [Jackey]
 - User account database
->  - Login
+* - Login
 Sign up
 Home page
 Upload content page
