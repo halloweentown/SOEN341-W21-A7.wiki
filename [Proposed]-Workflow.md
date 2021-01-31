@@ -42,4 +42,4 @@ Team members will review your code and documentation to ensure all Acceptance Cr
 
 else{ return to Step 6 }
 
-## 7. GO TO STEP 3
+## 8. GO TO STEP 3
