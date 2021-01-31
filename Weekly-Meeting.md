@@ -11,14 +11,15 @@ Jackey Weng | Present
 James Mariotti-Lapointe | Present
 
 ### Introduction
--Went over a brief introduction of all the members such that we can place a voice to the name 
--Said our names and field of study 
+- Went over a brief introduction of all the members such that we can place a voice to the name 
+- Said our names and field of study 
 
 ### Tasks to be done 
--The team decided on the front end to React Native
--The members assigned are Jackey, James, Jun Yi, and Zhuoyan
+**front end to be React Native**
+- The members assigned are Jackey, James, Jun Yi, and Zhuoyan
 
--the back end was decided to use Larabel
--the members assigned are Max, Rohit, James, and Mahery
+**the back end was decided to be Laravel**
+- the members assigned are Max, Rohit, James, and Mahery
 
+****
 ### Division of work
