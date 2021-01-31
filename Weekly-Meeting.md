@@ -12,11 +12,11 @@ James Mariotti-Lapointe | Present
 
 [Link to Raw Minutes](https://docs.google.com/document/d/11qL9YTQxJMQOWAtZU-fkDL_eauDBAmHuwCOioxeiNaI/edit?usp=sharing)
 
-### Introduction
+## Introduction
 - Went over a brief introduction of all the members such that we can place a voice to the name 
 - Said our names and field of study 
 
-### Tasks to be done 
+### Tasks to be done and Discussion 
 **front end to be React Native**
 - The members assigned are Jackey, James, Jun Yi, and Zhuoyan
 
@@ -30,5 +30,21 @@ James Mariotti-Lapointe | Present
 - The communication will through Readme and Draw.io
 - Microsoft Visual Studio
 
-****
-### Division of work
+**GitHub familiarization**
+- Github accounts
+- Projects
+- Github desktop client
+- Issues templates
+
+**Core Features**
+- Allow user to post a picture with text description [Rohit]
+- Allow user to following another user [Jun Yi]
+- Allow user to leave a comment for a picture that was posted [Jackey]
+- User account database
+>  - Login
+Sign up
+Home page
+Upload content page
+
+
+## Division of work
