@@ -23,5 +23,12 @@ James Mariotti-Lapointe | Present
 **the back end was decided to be Laravel**
 - the members assigned are Max, Rohit, James, and Mahery
 
+**Prototyping**
+- UI prototyping using [Wireframe](https://moqups.com/wireframe-tool/) through Draw.io
+
+**Documentation**
+- The communication will through Readme and Draw.io
+- Microsoft Visual Studio
+
 ****
 ### Division of work
