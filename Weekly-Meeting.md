@@ -22,7 +22,7 @@ James Mariotti-Lapointe | Present
 **front end to be React Native**
 - The members assigned are Jackey, James, Jun Yi, and Zhuoyan
 
-**the back end was decided to be Laravel**
+**The back end was decided to be Laravel**
 - the members assigned are Max, Rohit, James, and Mahery
 
 **Prototyping**
@@ -40,7 +40,7 @@ James Mariotti-Lapointe | Present
 
 **Core Features**
 - Allow user to post a picture with text description [Rohit]
-- Allow user to following another user [Jun Yi]
+- Allow user to follow another user [Jun Yi]
 - Allow user to leave a comment for a picture that was posted [Jackey]
    - User account database
    - Login
@@ -61,7 +61,7 @@ To be discussed from backlog idea
 - Everyone needs to tick off the tasks they have completed in the “set up” issue
 - Create user stories
 - Break down user stories
-- Style Guides, product research and tools
+- Style Guides, product research, and tools
 
 
 
