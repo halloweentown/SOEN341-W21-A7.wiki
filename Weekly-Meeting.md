@@ -10,6 +10,8 @@ Zhuoyan Li | Present
 Jackey Weng | Present
 James Mariotti-Lapointe | Present
 
+[Link to Raw Minutes](https://docs.google.com/document/d/11qL9YTQxJMQOWAtZU-fkDL_eauDBAmHuwCOioxeiNaI/edit?usp=sharing)
+
 ### Introduction
 - Went over a brief introduction of all the members such that we can place a voice to the name 
 - Said our names and field of study 
