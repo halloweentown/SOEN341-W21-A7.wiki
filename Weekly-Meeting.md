@@ -15,4 +15,3 @@ Introduction
 Tasks to be done 
 
 Division of work
-* hello
