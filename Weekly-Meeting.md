@@ -40,11 +40,27 @@ James Mariotti-Lapointe | Present
 - Allow user to post a picture with text description [Rohit]
 - Allow user to following another user [Jun Yi]
 - Allow user to leave a comment for a picture that was posted [Jackey]
-- User account database
-* - Login
-Sign up
-Home page
-Upload content page
+   - User account database
+   - Login
+   - Sign up
+   - Home page
+   - Upload content page
+
+**Possible functionalities**
+- Lost password
+- Profile page
+- Private accounts
+- Like button for content
+
+**Introduce one feature**
+To be discussed from backlog idea
+
+## Task assignment
+- Everyone needs to tick off the tasks they have completed in the “set up” issue
+- Create user stories
+- Break down user stories
+- Style Guides, product research and tools
 
 
-## Division of work
+
+
