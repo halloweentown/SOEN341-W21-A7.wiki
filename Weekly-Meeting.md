@@ -12,8 +12,7 @@ James Mariotti-Lapointe |
 
 Introduction
 
-*  hello
 Tasks to be done 
-* 
+
 Division of work
-* 
+* hello
