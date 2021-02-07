@@ -75,6 +75,7 @@ Zhuoyan Li | Present
 Jackey Weng | Present
 James Mariotti-Lapointe | Present
 
+[Link to the raw minutes](https://docs.google.com/document/d/1KxvcCfE041Q18wYD-XG4MSnM-gib3UOQ6EI-lsxAtvw/edit?usp=sharing)
 ## Agenda
 
 ### Pick the feature (US 11 & 14)
