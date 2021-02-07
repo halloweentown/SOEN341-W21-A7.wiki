@@ -66,28 +66,30 @@ To be discussed from backlog idea
 
 # Meeting #2 February 7-2021, 10am
 
+All members are present 
+
 ## Agenda
 
-###Pick the feature (US 11 & 14)
+### Pick the feature (US 11 & 14)
 
-###Branch workflow
+### Branch workflow
 - Branch for the user story
 
-###Grading scheme review
+### Grading scheme review
 - reviewed
 
-###Backlog review
+### Backlog review
 - review
 
-###Daily standups
+### Daily standups
 - Bot to remind us every 3 days
 
-###Testing procedures
-- Travis CI - Rohit is lead test engineer
+### Testing procedures
+- Travis CI - Rohit is the lead test engineer
 - Get reqs from class
 - Understand Travis CI integration
 - Speak with dev members to meet prof reqs:
 -Create test procedures
 
-##Task allocation
-- Created a meeting for front end and back end on top of the our group meeting 
+## Task allocation
+- Created a meeting for the front end and back end on top of our group meeting 
