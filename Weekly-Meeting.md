@@ -65,7 +65,15 @@ To be discussed from backlog idea
 
 
 # Meeting #2 February 7,2021, 10am-1pm
-All members are present 
+| Name        | Attendance   |
+| ------------- |:-------------|
+Maxime Giroux | Present
+Mahery Ranaivoarison | Present
+Rohit Vaidya | Present
+Jun Yi Loy | Present
+Zhuoyan Li | Present
+Jackey Weng | Present
+James Mariotti-Lapointe | Present
 
 ## Agenda
 
