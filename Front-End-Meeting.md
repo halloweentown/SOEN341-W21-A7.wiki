@@ -1,4 +1,4 @@
-## Feb 10th, 7PM - 8PM
+## Feb 10th, 7PM - 9PM
 
 | Name        | Attendance   |
 | ------------- |:-------------|
