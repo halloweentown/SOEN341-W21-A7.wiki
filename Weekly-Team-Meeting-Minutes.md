@@ -102,13 +102,13 @@ James Mariotti-Lapointe | Present
 ## Task allocation
 - Created a meeting for the front end and back end on top of our group meeting 
 
-# Meeting #2 February 7,2021, 10am-1:30pm
+# Meeting #2 February 14,2021, 11am-1:30pm
 Present: ALL
 Absent: None
 
 [Link to Raw Minutes](https://docs.google.com/document/d/1tfx2lkal7XTu1q8ycB4yw2ZXXZOU008yFZG7bHL4cAs/edit?usp=sharing)
 
-Agenda
+## Agenda
 * Progress update
 * Architecture review/design
 * User Story points & ideal hours
