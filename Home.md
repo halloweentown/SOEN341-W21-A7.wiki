@@ -6,7 +6,7 @@ Welcome to the SOEN341-W21-A7 wiki!!
 
 # Meeting Minutes - Entire Team
 * [Meeting 1 - January 31st](https://github.com/halloweentown/SOEN341-W21-A7.wiki.git)
-* [Meeting 2 - Feb 7th](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Meeting-3)
+* [Meeting 2 - Feb 7th](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Meeting-2)
 * [Meeting 3 - Feb 14th](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Meeting-3)
 * [Meeting 4 - Feb 18th](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Weekly-Team-Meeting-Minutes#meeting-4-february-182021-930pm-1130pm)
 * [Meeting 4 - Feb 21st](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Weekly-Team-Meeting-Minutes/_edit#team-wide-meeting-5-february-21-2021-1100-1200)
