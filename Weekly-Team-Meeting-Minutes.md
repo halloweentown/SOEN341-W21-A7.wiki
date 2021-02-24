@@ -1,0 +1,62 @@
+# Meeting #1 January 31, 2021 10am - 1pm
+
+| Name        | Attendance   |
+| ------------- |:-------------|
+Maxime Giroux | Present
+Mahery Ranaivoarison | Present
+Rohit Vaidya | Present
+Jun Yi Loy | Present
+Zhuoyan Li | Present
+Jackey Weng | Present
+James Mariotti-Lapointe | Present
+
+[Link to Raw Minutes](https://docs.google.com/document/d/11qL9YTQxJMQOWAtZU-fkDL_eauDBAmHuwCOioxeiNaI/edit?usp=sharing)
+
+## Introduction
+- Went over a brief introduction of all the members such that we can place a voice to the name 
+- Said our names and field of study 
+
+## Tasks to be done and Discussion 
+**front end to be React Native**
+- The members assigned are Jackey, James, Jun Yi, and Zhuoyan
+
+**The back end was decided to be Laravel**
+- the members assigned are Max, Rohit, James, and Mahery
+
+**Prototyping**
+- UI prototyping using [Wireframe](https://moqups.com/wireframe-tool/) through Draw.io
+
+**Documentation**
+- The communication will through Readme and Draw.io
+- Microsoft Visual Studio
+
+**GitHub familiarization**
+- Github accounts
+- Projects
+- Github desktop client
+- Issues templates
+
+**Core Features**
+- Allow user to post a picture with text description [Rohit]
+- Allow user to follow another user [Jun Yi]
+- Allow user to leave a comment for a picture that was posted [Jackey]
+   - User account database
+   - Login
+   - Sign up
+   - Home page
+   - Upload content page
+
+**Possible functionalities**
+- Lost password
+- Profile page
+- Private accounts
+- Like button for content
+
+**Introduce one feature**
+To be discussed from backlog idea
+
+## Task assignment
+- Everyone needs to tick off the tasks they have completed in the “set up” issue
+- Create user stories
+- Break down user stories
+- Style Guides, product research, and tools
