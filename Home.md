@@ -3,7 +3,7 @@ Welcome to the SOEN341-W21-A7 wiki!!
 # Table of Contents
 1. [Readme.md](https://github.com/halloweentown/SOEN341-W21-A7#readme)
 2. [Workflow](https://github.com/halloweentown/SOEN341-W21-A7/wiki/%5BProposed%5D-Workflow)
-3. [Database Structure Documentation](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Preliminary-Database-Structure)
+3. [Database Structure Documentation](https://drive.google.com/file/d/10IcymVgaYvWETzGzjB-h8X5wBnPWbi6C/view)
 4. [Resource: Back End Installers](https://drive.google.com/drive/folders/19nW0SG3vJg27Y9cTe0QWiLx31MuLhAIK?usp=sharing)
 5. [Travis CI Request history Example](https://drive.google.com/file/d/1NMKFUF-SsAhF2iohWpGttLsanP-piGCp/view?usp=sharing)
 6. Meeting minutes:
