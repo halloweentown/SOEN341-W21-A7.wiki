@@ -5,6 +5,8 @@ Welcome to the SOEN341-W21-A7 wiki!!
 2. [Workflow](https://github.com/halloweentown/SOEN341-W21-A7/wiki/%5BProposed%5D-Workflow)
 3. [Database Structure Documentation](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Preliminary-Database-Structure)
 4. [Resource: Back End Installers](https://drive.google.com/drive/folders/19nW0SG3vJg27Y9cTe0QWiLx31MuLhAIK?usp=sharing)
+5. [Travis CI Request history Example](https://drive.google.com/file/d/1NMKFUF-SsAhF2iohWpGttLsanP-piGCp/view?usp=sharing)
+6. Meeting minutes:
 
 # Meeting Minutes - Entire Team
 * [Meeting 1 - January 31st](https://github.com/halloweentown/SOEN341-W21-A7.wiki.git)
