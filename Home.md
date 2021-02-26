@@ -1,7 +1,7 @@
 Welcome to the SOEN341-W21-A7 wiki!!
 
 # Table of Contents
-1. [Readme.md](https://github.com/halloweentown/SOEN341-W21-A7)
+1. [Readme.md](https://github.com/halloweentown/SOEN341-W21-A7#readme)
 2. [Workflow](https://github.com/halloweentown/SOEN341-W21-A7/wiki/%5BProposed%5D-Workflow)
 3. [Database Structure Documentation]()
 
