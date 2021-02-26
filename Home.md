@@ -4,8 +4,7 @@ Welcome to the SOEN341-W21-A7 wiki!!
 1. [Readme.md](https://github.com/halloweentown/SOEN341-W21-A7#readme)
 2. [Workflow](https://github.com/halloweentown/SOEN341-W21-A7/wiki/%5BProposed%5D-Workflow)
 3. [Database Structure Documentation](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Preliminary-Database-Structure)
-4. Resources
-> [Back End Installers](https://drive.google.com/drive/folders/19nW0SG3vJg27Y9cTe0QWiLx31MuLhAIK?usp=sharing)
+4. [Resource: Back End Installers](https://drive.google.com/drive/folders/19nW0SG3vJg27Y9cTe0QWiLx31MuLhAIK?usp=sharing)
 
 # Meeting Minutes - Entire Team
 * [Meeting 1 - January 31st](https://github.com/halloweentown/SOEN341-W21-A7.wiki.git)
