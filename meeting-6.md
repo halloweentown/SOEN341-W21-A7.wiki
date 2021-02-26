@@ -12,4 +12,5 @@ James Mariotti-Lapointe | Present
 ## Discussion
 * Finalizing the project
 * Merging into main 
-* What to demos
+* What to demo
+
