@@ -16,7 +16,7 @@ Welcome to the SOEN341-W21-A7 wiki!!
 * [Meeting 5 - Feb 21st](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Meeting-5)
 * [Meeting 6 - Feb 25](https://github.com/halloweentown/SOEN341-W21-A7/wiki/meeting-6)
 ## Back-End Meeting Minutes
-[Back-End Meeting Cnompilation](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Back-End-Meetings)
+[Back-End Meeting Compilation](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Back-End-Meetings)
 
 ## Front-End Meeting Minutes
 [Front End Meeting Compilation](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Front-End-Meeting)
