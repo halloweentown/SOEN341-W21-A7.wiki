@@ -5,11 +5,21 @@ Maxime Giroux | Present
 Mahery Ranaivoarison | Present
 Rohit Vaidya | Present
 Jun Yi Loy | Present
-Zhuoyan Li | Present
+Zhuoyan Li | absent
 Jackey Weng | Present
 James Mariotti-Lapointe | Present
 
+
+## Discussion
 * Sprint Retrospective
-* Backlog Grooming (Card sizing, grooming, etc.)
+* core feature “Follow a user”
 * Sprint 3 backlog committed
-* Q's for TA's compiled and submitted
+* Discussing subtask: Story points, description, requirements, risk
+* Testing such that the 3 core features run smoothly without any problems 
+* Organized/grooming backlog such as introducing new features for sprint 4 
+* Assignment of task 
+* Introduced architecture 
+* Discuss due dates
+
+## Questions to ask client
+* What are the specification for following a user 
