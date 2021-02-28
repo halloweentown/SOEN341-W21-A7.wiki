@@ -22,3 +22,6 @@ Welcome to the SOEN341-W21-A7 wiki!!
 
 ## Front-End Meeting Minutes
 [Front End Meeting Compilation](https://github.com/halloweentown/SOEN341-W21-A7/wiki/Front-End-Meeting)
+
+## Sprint Evaluation 
+[Sprint 3 ](https://docs.google.com/spreadsheets/d/1Gj6yowkVw4PqyC8SaN495ChsdqcRtDNbRTvCvI5vHUY/edit#gid=0)
