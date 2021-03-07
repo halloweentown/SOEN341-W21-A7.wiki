@@ -1,4 +1,4 @@
-# Team wide meeting #8 March 7 2021, 11:30AM
+# Team meeting #8 March 7 2021, 11:30AM
 | Name        | Attendance   |
 | ------------- |:-------------|
 Maxime Giroux | Present
