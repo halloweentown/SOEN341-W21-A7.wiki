@@ -5,7 +5,7 @@ Maxime Giroux | Present
 Mahery Ranaivoarison | Absent
 Rohit Vaidya | Absent
 Jun Yi Loy | Present
-Zhuoyan Li | absent
+Zhuoyan Li | Present
 Jackey Weng | Present
 James Mariotti-Lapointe | Absent
 
