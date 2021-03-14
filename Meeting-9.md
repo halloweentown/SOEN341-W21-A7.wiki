@@ -17,5 +17,14 @@ James Mariotti-Lapointe | Present
 * Going over grading scheme
 * Fixing the issues cards for sprint 3 to follow the criteria
 * Created an architecture (MVC)
-* Schedule another meeting on tuesday night 
+
+## To Do 
+* Set up core feature 3 for the backend 
+* integration of both frontend and backend 
+* set up Travis CI for the user stories 
+
+
+### Scheduled another meeting Tuesday night 
+
+
 
