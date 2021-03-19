@@ -12,9 +12,9 @@ James Mariotti-Lapointe | Present
 
 
 ## Discussion
-Last review for sprint 3 criteria
-Went over the demo version to show during the tutorial  
-Discussed the additional feature it being the user profile page for sprint 4 
-Created the issue card for the profile page 
-Finished up the Architectural design to be pushed to main 
+* Last review for sprint 3 criteria
+* Went over the demo version to show during the tutorial  
+* Discussed the additional feature it being the user profile page for sprint 4 
+* Created the issue card for the profile page 
+* Finished up the Architectural design to be pushed to main 
 
