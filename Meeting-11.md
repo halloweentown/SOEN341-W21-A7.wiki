@@ -14,7 +14,7 @@ James Mariotti-Lapointe | Absent
 * User Profiles: should be able to (1) show what a user has posted before (2) show who the user has followed and followed by whom (SELECTED)
 ## Discussion:
 * Task to be done for sprint 4(core feature, report, slides, test cases)
-***
+
 ## Work Allocation:
 * Jackey: report document, slides
 * Max: Setting up another page for user profile and getting the user post 
