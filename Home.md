@@ -31,3 +31,4 @@ Welcome to the SOEN341-W21-A7 wiki!!
 * [Sprint 1](https://docs.google.com/spreadsheets/d/1gs0IDbbtNSP9LggcaedKTVtoTRCYKRJFTi9f7vs37ng/edit#gid=0)
 * [Sprint 2](https://docs.google.com/spreadsheets/d/153eB1Gn2Ir85uhrmawp18DOZNIF7FAkl5yfttlXTPIE/edit#gid=0)
 * [Sprint 3 ](https://docs.google.com/spreadsheets/d/1Gj6yowkVw4PqyC8SaN495ChsdqcRtDNbRTvCvI5vHUY/edit#gid=0)
+* [Sprint 4](https://docs.google.com/spreadsheets/d/16Kl-j7lXCSv130DWBVLOmIzfMGVzr1N8Bp4WsL9RB_M/edit#gid=0)
