@@ -4,7 +4,7 @@ Sprint 4 (DUE:16 April)
 | Name        | Attendance   |
 | ------------- |:-------------|
 Maxime Giroux | Present
-Mahery Ranaivoarison | Present
+Mahery Ranaivoarison | Absent
 Rohit Vaidya | Present
 Jun Yi Loy | Present
 Zhuoyan Li | Absent
