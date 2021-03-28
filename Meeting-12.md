@@ -1,6 +1,6 @@
 Sprint 4 (DUE:16 April)
 
-# Team meeting #12  March 28 2021, 11:30am  
+# Team meeting #12  March 28 2021, 11:30am - 12am
 | Name        | Attendance   |
 | ------------- |:-------------|
 Maxime Giroux | Present
