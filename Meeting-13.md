@@ -27,16 +27,17 @@ James Mariotti-Lapointe | Present
 * Max(Explanation on Framework)
 * Mahery(Demo of follow Feature)
 * Jun(Conclusion)
+* Jackey(Help out)
 
-## Auto testing
+# Auto testing
 * Rohit
 * Parker
 
-## Static Tool
+# Static Tool
 * Max(running the tool)
 * Jackey and Jun on explaining 
 
-## Diagram
+# Diagram
 * James: Update diagram to include profile page
 
 ## Issues
