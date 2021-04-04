@@ -1,6 +1,6 @@
 Sprint 4 (DUE:16 April)
 
-# Team meeting #13  April 4 2021, 11:30am  
+# Team meeting #13  April 4 2021, 11:30am - 2pm
 | Name        | Attendance   |
 | ------------- |:-------------|
 Maxime Giroux | Present
@@ -39,4 +39,5 @@ James Mariotti-Lapointe | Present
 ## Diagram
 * James: Update diagram to include profile page
 
-
+## Issues
+* Fixing issues on GitHub that caused issues for other members
