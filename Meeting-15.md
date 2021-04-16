@@ -18,3 +18,4 @@ James Mariotti-Lapointe | Present
 ## Discussion 
 * Final report review
 * Final slide review 
+* Last word 
